@@ -10,4 +10,4 @@ Other documents such as presentations (may be outdated but cleaned out occasiona
 
 Questions, comments and hate mail to [Paul Houghton](https://github.com/paulirotta)
 
-Special thanks to [Futurice](http://futurice.com/ and [EIT Digital](https://www.eitdigital.eu/) for their support in creating this library and helping the world turn a little bit faster with great concurrent applications.
+Special thanks to [Futurice](http://futurice.com/) and [EIT Digital](https://www.eitdigital.eu/) for their support in creating this library and helping the world turn a little bit faster with great concurrent applications.
