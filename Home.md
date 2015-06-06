@@ -1,5 +1,4 @@
 # Android Reactive Cascade
-Welcome to the Cascade wiki
 
 Please be patient as the documentation comes together.
 
